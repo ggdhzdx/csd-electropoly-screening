@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Local CSD outputs (do not redistribute raw CSD CIF files)
+cif/
+figure/
+results/
+*.cif
+*.json
+*.xlsx
